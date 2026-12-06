@@ -74,7 +74,6 @@
   function cardHTML(p) {
     const knownStock = Number.isFinite(p.stock);
     const out = knownStock && p.stock <= 0;
-    const low = knownStock && !out && p.stock <= LOW_STOCK_THRESHOLD;
     const inCart = cart[p.id] || 0;
     const q = Math.max(1, Math.min(state.draftQty[p.id] || 1, stockLimit(p)));
     const img = p.image || LOGO;
@@ -82,7 +81,7 @@
     <article class="card" data-id="${p.id}">
       <button class="card-img" data-action="zoom" aria-label="Ver ${esc(p.name)}">
         <img src="${img}" alt="${esc(p.name)}" loading="lazy"${p.image ? "" : ' class="placeholder"'}>
-        ${out ? '<span class="badge out">Agotado</span>' : low ? '<span class="badge">¡Últimas unidades!</span>' : ""}
+        ${out ? '<span class="badge out">Agotado</span>' : ""}
       </button>
       <div class="card-body">
         <span class="tag">${esc(p.category)}</span>
@@ -301,10 +300,8 @@
       ? "Disponibilidad por confirmar"
       : p.stock <= 0
         ? "Agotado"
-        : p.stock <= LOW_STOCK_THRESHOLD
-          ? `¡Últimas ${p.stock} unidades!`
-          : `${p.stock} unidades disponibles`;
-    st.className = "stock" + (Number.isFinite(p.stock) && p.stock <= LOW_STOCK_THRESHOLD ? " low" : "");
+        : `${p.stock} ${p.stock === 1 ? "unidad" : "unidades"} disponibles`;
+    st.className = "stock";
     $("#modalAdd").disabled = Number.isFinite(p.stock) && p.stock <= 0;
     modal.hidden = false; document.body.style.overflow = "hidden";
   }
