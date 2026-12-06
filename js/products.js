@@ -38,7 +38,6 @@ const PRODUCTS = [
   { id: 32, name: "Mini Bloom Fresh",         ref: "",            category: "Cuidado personal", price: 1500,  stock: 38, image: "img/productos/p32.webp" },
   { id: 36, name: "Llavero de peluche rosado",              ref: "",            category: "Accesorios",       price: 10000, stock: 6,  image: "img/productos/p36.webp" },
   { id: 37, name: "Llavero de peluche con gafas",           ref: "",            category: "Accesorios",       price: 10000, stock: 4,  image: "img/productos/p37.webp" },
-  { id: 38, name: "Tarro de plástico Stitch",               ref: "",            category: "Accesorios",       price: 17000, stock: 1,  image: "img/productos/p38.webp" },
   { id: 39, name: "Organizador de tocador",                 ref: "",            category: "Accesorios",       price: 20000, stock: 3,  image: "img/productos/p39.webp" },
   { id: 40, name: "Lapicero de personajes (sin luz)",       ref: "",            category: "Accesorios",       price: 5000,  stock: 4,  image: "img/productos/p40.webp" },
   { id: 41, name: "Lapicero de capibara",                   ref: "",            category: "Accesorios",       price: 5000,  stock: 3,  image: "img/productos/p41.webp" },
