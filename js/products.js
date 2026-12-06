@@ -41,7 +41,7 @@ const PRODUCTS = [
   { id: 39, name: "Organizador de tocador",                 ref: "",            category: "Accesorios",       price: 20000, stock: 3,  image: "img/productos/p39.webp" },
   { id: 40, name: "Lapicero de personajes (sin luz)",       ref: "",            category: "Accesorios",       price: 5000,  stock: 4,  image: "img/productos/p40.webp" },
   { id: 41, name: "Lapicero de capibara",                   ref: "",            category: "Accesorios",       price: 5000,  stock: 3,  image: "img/productos/p41.webp" },
-  { id: 42, name: "Tarro de plástico Snoopy",               ref: "",            category: "Accesorios",       price: 17000, stock: 3,  image: "img/productos/p42.webp" },
+  { id: 42, name: "Tarro de plástico Snoopy",               ref: "",            category: "Accesorios",       description: "Disponible en color rosado y verde.", price: 17000, stock: 2,  image: "img/productos/p42.webp" },
   { id: 43, name: "Organizador con sticker",                ref: "",            category: "Accesorios",       price: 25000, stock: 2,  image: null },
   { id: 100, name: "CARRO A CONTROL REMOTO", ref: "LBI20417", category: "Juguetería", subcategory: "", description: "Carro de juguete a control remoto, ideal para disfrutar momentos de diversión y carreras.", price: 18000, stock: 3, image: "img/productos/juguete_01.webp" },
   { id: 101, name: "BALON # 2", ref: "26785", category: "Juguetería", subcategory: "", description: "Balón tamaño #2, práctico para juegos recreativos y actividades al aire libre.", price: 10000, stock: 2, image: "img/productos/juguete_02.webp" },
